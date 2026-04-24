@@ -5,6 +5,7 @@ git clone https://github.com/Mokres/cheat-builder-pro.git
 cd cheat-builder-pro
 chmod +x cheats.sh
 ./cheats.sh
+The username and passwort is Mokres
 ```
 
 # Donation
