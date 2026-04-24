@@ -1,2 +1,12 @@
-# AI-CHEAT-BUILDER-PRO
-AI Cheat Builder Pro is a Kali Linux script that generates professional, undetectable C++ cheats for any Windows game. Wallhack, Aimbot, God Mode, No Recoil, Speed Hack, Fly Hack, No Cooldown, Unlimited Resources, or custom cheats you describe.
+# Installation
+
+```bash
+git clone https://github.com/DEIN_USERNAME/cheat-builder-pro.git
+cd cheat-builder-pro
+chmod +x cheats.sh
+./cheats.sh
+```
+
+# Donation
+
+Your support means a lot! If you'd like to support this project, you can donate via PayPal: https://paypal.me/OmarBdawoy1 - Thank you!
