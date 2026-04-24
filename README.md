@@ -1,7 +1,7 @@
 # Installation
 
 ```bash
-git clone https://github.com/DEIN_USERNAME/cheat-builder-pro.git
+git clone https://github.com/Mokres/cheat-builder-pro.git
 cd cheat-builder-pro
 chmod +x cheats.sh
 ./cheats.sh
